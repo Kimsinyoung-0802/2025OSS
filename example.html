@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+        body {
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            background-color: #f5f5f5; 
+            font-family: Arial, sans-serif;
+        }
+
+        .div_signin_form {
+            width: 100%;
+            max-width: 330px; 
+            padding: 15px;
+        }
+
+        .logo {
+            margin-bottom: 20px;
+            color: #7952b3;
+        }
+
+        .signin_title {
+            font-size: 28px;
+            font-weight: 400; 
+            margin-bottom: 24px;
+        }
+
+        .form_inputs {
+            margin-bottom: 16px;
+        }
+
+        .form_input {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: 1px solid #ced4da; 
+            box-sizing: border-box; 
+        }
+        
+        #input_email {
+            border-bottom: none; 
+            border-top-left-radius: 6px;
+            border-top-right-radius: 6px;
+        }
+        #input_password {
+            border-top-left-radius: 0;
+            border-top-right-radius: 0;
+            border-bottom-left-radius: 6px;
+            border-bottom-right-radius: 6px;
+        }
+
+        .checkbox_area {
+            text-align: left;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+        .checkbox_area input {
+            vertical-align: middle;
+            margin-top: -1px;
+        }
+
+        .btn_signin {
+            width: 100%;
+            padding: 12px;
+            background-color: #0d6efd; 
+            color: white; 
+            border: none;
+            border-radius: 6px;
+            font-size: 20px;
+            font-weight: 400;
+            cursor: pointer;
+            transition: background-color 0.2s; 
+        }
+        .btn_signin:hover {
+            background-color: #0b5ed7; 
+        }
+
+        .copyright {
+            margin-top: 48px;
+            font-size: 14px;
+            color: #6c757d; 
+        }
+
+    </style>
+</head>
+<body>
+    <div class="div_signin_form">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="72" height="57" fill="currentColor" class="bi bi-bootstrap-fill" viewBox="0 0 16 16">
+                <path d="M6.375 7.125V4.658h1.78c.973 0 1.542.457 1.542 1.237 0 .802-.604 1.23-1.764 1.23H6.375zm0 3.762h1.898c1.184 0 1.81-.48 1.81-1.377 0-.885-.65-1.348-1.88-1.348H6.375v2.725z"/>
+                <path d="M4.002 0a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V4a4 4 0 0 0-4-4h-8zm1.06 12V3.545h3.399c1.587 0 2.543.809 2.543 2.11 0 .884-.65 1.675-1.483 1.816v.1c1.143.117 1.904.931 1.904 2.032 0 1.338-1.01 2.373-2.842 2.373H5.062z"/>
+            </svg>
+        </div>
+        
+        <h2 class="signin_title">Please sign in</h2>
+
+        <div class="form_inputs">
+            <input type="email" id="input_email" class="form_input" placeholder="Email address" required autofocus>
+            <input type="password" id="input_password" class="form_input" placeholder="Password" required>
+        </div>
+
+        <div class="checkbox_area">
+            <label>
+                <input type="checkbox" value="remember-me"> Remember me
+            </label>
+        </div>
+        
+        <button class="btn_signin">Sign in</button>
+        
+        <p class="copyright">&copy; 2017–2025</p>
+    </div>
+</body>
+</html>

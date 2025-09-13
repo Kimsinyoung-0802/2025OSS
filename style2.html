@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>week2-assignment#1</title>
+    <style>
+        body {
+            background: #d14836;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px; 
+        }
+        header {
+            background: #d14836;
+            color: #fff;
+            padding: 32px 40px 10px 40px;
+        }
+        header h1 {
+            font-size: 49px; 
+            margin: 0 0 16px 0;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 25px; 
+            margin: 0 0 24px 0;
+            font-weight: 400;
+        }
+        main {
+            background: #fff;
+            margin: 0 10px;
+            box-sizing: border-box;
+            padding: 0;
+        }
+        .row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 0 24px;
+            gap: 32px;
+        }
+        .content {
+            flex: 1 1 0;
+            padding: 32px 0 0 0;
+        }
+        .content h2 {
+            color: #d14836;
+            font-size: 27px; 
+            margin: 0 0 12px 0;
+            font-weight: bold;
+        }
+        .content p {
+            font-size: 14px; 
+            margin: 0 0 16px 0;
+        }
+        .links {
+            margin: 0 0 24px 0;
+        }
+        .links a {
+            color: #d14836;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 8px;
+            font-size: 12px; 
+        }
+        .links a:hover {
+            text-decoration: underline;
+        }
+        .no-style-title {
+            color: #d14836;
+            font-size: 18px; 
+            font-weight: bold;
+            margin: 32px 0 8px 0;
+        }
+        .no-style-link {
+            color: #d14836;
+            text-decoration: underline;
+            font-weight: bold;
+            font-size: 12px; 
+        }
+        .side-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 32px;
+            min-width: 200px;
+        }
+        .side-menu button {
+            background: #d14836;
+            color: #fff;
+            border: none;
+            border-radius: 24px;
+            padding: 11px 0; 
+            font-size: 15px; 
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s, border 0.2s;
+        }
+        .side-menu .active,
+        .side-menu button:focus {
+            background: #fff;
+            color: #d14836;
+            border: 3px solid #d14836;
+        }
+        .side-menu button:not(.active) {
+            border: none;
+        }
+        .side-menu button:last-child {
+            margin-bottom: 0;
+        }
+        .sidebar {
+            background: #f8d8d3;
+            color: #d14836;
+            padding: 21px 21px;
+            font-size: 16px; 
+            font-weight: bold;
+            margin-top: 0;
+        }
+        .sidebar span {
+            font-weight: normal;
+            font-size: 13px; 
+            display: block;
+            margin-top: 10px;
+            color: #d14836;
+        }
+        footer {
+            background: #d14836;
+            color: #fff;
+            text-align: center;
+            padding: 21px 28px; 
+            font-size: 14px; 
+            border-radius: 0 0 16px 16px;
+            margin: 0;
+        }
+        @media (max-width: 900px) {
+            .row {
+                flex-direction: column;
+                gap: 0;
+                padding: 0 8px;
+            }
+            .side-menu {
+                flex-direction: row;
+                gap: 8px;
+                margin: 24px 0 0 0;
+                min-width: 0;
+                justify-content: flex-end;
+            }
+            .side-menu button {
+                font-size: 12px; 
+                padding: 9px 11px;
+                min-width: 106px; 
+            }
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 27px; } 
+            header p { font-size: 14px; }  
+            .content h2 { font-size: 16px; } 
+            .sidebar { font-size: 12px; padding: 14px 7px; } 
+            footer { font-size: 11px; padding: 11px 4px; } 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Homepage</h1>
+        <p>Use the menu to select different Stylesheets</p>
+    </header>
+    <main>
+        <div class="row">
+            <section class="content">
+                <h2>Same Page Different Stylesheets</h2>
+                <p>
+                    This is a demonstration of how different stylesheets can change the layout of your HTML page.
+                    You can change the layout of this page by selecting different stylesheets in the menu, or by selecting one of the following links:
+                </p>
+                <div class="links">
+                    <a href="#">Stylesheet1</a>,
+                    <a href="#">Stylesheet2</a>,
+                    <a href="#">Stylesheet3</a>,
+                    <a href="#">Stylesheet4</a>.
+                </div>
+                <div class="no-style-title">No Styles</div>
+                <p>
+                    This page uses DIV elements to group different sections of the HTML page.
+                    Click here to see how the page looks like with no stylesheet:
+                    <span class="no-style-link">No Stylesheet.</span>
+                </p>
+            </section>
+            <nav class="side-menu">
+                <button>Stylesheet 1</button>
+                <button class="active">Stylesheet 2</button>
+                <button>Stylesheet 3</button>
+                <button>Stylesheet 4</button>
+                <button>No Stylesheet</button>
+            </nav>
+        </div>
+        <aside class="sidebar">
+            Side-Bar
+            <span>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</span>
+        </aside>
+    </main>
+    <footer>
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
+    </footer>
+</body>
+</html>
